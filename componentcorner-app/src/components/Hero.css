@@ -1,0 +1,35 @@
+.hero {
+  background: linear-gradient(
+    rgba(30, 40, 90, 0.65),
+    rgba(30, 40, 90, 0.65)
+  ),
+  url('https://placehold.co/1200x400/667eea/ffffff?text=WinterGlow')
+  center/cover;
+
+  min-height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.hero-button {
+  background: white;
+  color: #667eea;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
